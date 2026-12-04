@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Hongxian Lu — Big Data Science and Technology student exploring artificial intelligence, data science and FinTech through thoughtful analytical products.">
+  <meta name="theme-color" content="#f8f9fc">
+  <title>My Digital World — Hongxian Lu | Interactive Digital Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23FFCF45'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='28' fill='%23282D39'%3EHL%3C/text%3E%3C/svg%3E">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="#home" aria-label="Hongxian Lu, home"><span class="brand-mark" aria-hidden="true">HL<span>.</span></span><span class="brand-name">HONGXIAN LU</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#insights">Insights</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="true" title="Switch theme"><svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.1A8.7 8.7 0 0 1 9.9 3.5a8.7 8.7 0 1 0 10.6 10.6Z"/></svg></button>
+        <button class="menu-toggle icon-button" type="button" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero world-hero hub-home section container" id="home" aria-labelledby="hero-title" data-guide-section="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="world-badge" aria-hidden="true">✦</span> MY DIGITAL WORLD <span class="world-edition">/ HONGXIAN LU</span></p>
+        <h1 id="hero-title">My Digital <span class="world-word">World<span class="world-period">.</span></span></h1>
+        <p class="hero-fields">Data Science <span>·</span> Artificial Intelligence <span>·</span> FinTech</p>
+        <p class="hero-intro">Six doorways. One curious mind. Choose a space and make yourself at home.</p>
+        <div class="button-row"><a class="button button-primary" id="start-tour" href="#digital-tour" aria-controls="digital-tour">Start Guided Tour</a></div>
+        <div class="hero-caption"><span class="small-cross" aria-hidden="true">✦</span> Analytical mind. Creative spirit. Always exploring.</div>
+      </div>
+      <div class="hub-grid" aria-label="Explore my digital world"><div id="home-guide-slot"><div class="digital-guide" id="digital-guide" data-guide-state="loading" aria-label="Hongxian’s digital world">
+        <div class="world-scene" id="world-scene">
+          <div class="scene-grid" aria-hidden="true"></div><div class="scene-ring" aria-hidden="true"></div>
+          <div class="scene-sphere sphere-yellow" aria-hidden="true"></div><div class="scene-sphere sphere-purple" aria-hidden="true"></div><div class="scene-cube" aria-hidden="true"></div>
+          <div class="floating-card card-data" aria-hidden="true"><span class="floating-icon">{ }</span><span>Data with<br><strong>direction.</strong></span></div>
+          <div class="floating-card card-ideas" aria-hidden="true"><span class="floating-icon">✦</span><span>Ideas into<br><strong>possibility.</strong></span></div>
+          <div class="guide-speech" id="guide-speech" role="status" aria-live="polite" aria-atomic="true"><span class="speech-greeting">YOUR DIGITAL GUIDE</span><p id="guide-message">Hey! I'm Hongxian. Welcome to my digital world. Ready to explore?</p></div>
+          <div class="character-platform" aria-hidden="true"><div class="platform-top"></div><div class="platform-base"></div></div>
+          <div class="character-visual" id="character-visual" role="img" aria-label="Hongxian’s illustrated digital character">
+            <canvas id="guide-still" width="512" height="512" aria-hidden="true"></canvas>
+            <img id="guide-animation" src="assets/digital-hongxian.gif" alt="" width="512" height="512" fetchpriority="high" hidden>
+            <span class="character-fallback" id="character-fallback" hidden>Meet Hongxian<br><span>Your digital guide</span></span>
+          </div>
+          <div class="scene-nameplate"><span class="nameplate-symbol" aria-hidden="true">h.</span><div><strong>Hongxian Lu</strong><span>A human behind the ideas.</span></div></div>
+        </div>
+        <div class="guide-controls"><button id="guide-motion-toggle" class="guide-motion-toggle" type="button" aria-controls="character-visual" aria-pressed="true" disabled><span class="motion-control-icon" aria-hidden="true">Ⅱ</span><span id="guide-motion-label">Loading character…</span></button><span class="guide-format">Illustrated GIF character · CSS spatial scene</span></div>
+        <noscript><p class="guide-nojs">Enable JavaScript to display the character with animation controls. All portfolio sections remain available below.</p></noscript>
+      </div></div>
+      <a class="hub-card hub-about" href="#about" data-hub="about"><span class="hub-card-top"><span class="hub-card-number">01 / THE PERSON</span><span class="hub-card-icon" aria-hidden="true">◎</span></span><h2>About Me</h2><p>The curiosity, perspective and purpose behind my work.</p><span class="hub-card-open">Explore my perspective <span aria-hidden="true">+</span></span></a>
+      <a class="hub-card hub-journey" href="#journey" data-hub="journey"><span class="hub-card-top"><span class="hub-card-number">02 / THE PATH</span><span class="hub-card-icon" aria-hidden="true">◇</span></span><h2>My Journey</h2><p>University life, learning and a direction still taking shape.</p><span class="hub-card-open">Follow the journey <span aria-hidden="true">+</span></span></a>
+      <a class="hub-card hub-toolkit" href="#toolkit" data-hub="toolkit"><span class="hub-card-top"><span class="hub-card-number">03 / THE CRAFT</span><span class="hub-card-icon" aria-hidden="true">{ }</span></span><h2>My Toolkit</h2><p>The analytical, AI and prototyping tools I work with.</p><span class="hub-card-open">Open the toolkit <span aria-hidden="true">+</span></span></a>
+      <a class="hub-card hub-projects" href="#projects" data-hub="projects"><span class="hub-card-top"><span class="hub-card-number">04 / THE WORK</span><span class="hub-card-icon" aria-hidden="true">▦</span></span><h2>Project Gallery</h2><p>Four ways of turning data and ideas into experiences.</p><span class="hub-card-open">Step into the gallery <span aria-hidden="true">+</span></span></a>
+      <a class="hub-card hub-beyond" href="#experience" data-hub="beyond"><span class="hub-card-top"><span class="hub-card-number">05 / THE CONNECTIONS</span><span class="hub-card-icon" aria-hidden="true">✦</span></span><h2>Beyond Tech</h2><p>Campus leadership, collaboration and building with people.</p><span class="hub-card-open">Meet the other side <span aria-hidden="true">+</span></span></a>
+      <a class="hub-card hub-network" href="#insights" data-hub="network"><span class="hub-card-top"><span class="hub-card-number">06 / THE CONNECTION</span><span class="hub-card-icon" aria-hidden="true">⌁</span></span><h2>Network Lab</h2><p>Real browser observations. A closer look under the surface.</p><span class="hub-card-open">Explore the connection <span aria-hidden="true">+</span></span></a>
+      </div>
+      <div class="hero-bottom"><span>BUILT ON CURIOSITY. DRIVEN BY POSSIBILITY.</span><a href="#about">Meet the person behind the world</a></div>
+    </section>
+
+    <section class="digital-tour section container" id="digital-tour" aria-labelledby="tour-title" hidden>
+      <header class="tour-heading"><div><p class="eyebrow">MEET YOUR DIGITAL GUIDE</p><h2 id="tour-title" tabindex="-1">A little more <span class="serif accent">about my world.</span></h2></div><button class="button button-outline button-small" id="exit-tour" type="button">Exit Tour</button></header>
+      <nav class="tour-chapters" aria-label="Choose a tour chapter">
+        <button type="button" data-tour-chapter="0" aria-current="step"><span>CHAPTER 1</span><strong>Welcome</strong><small>A quick hello</small></button>
+        <button type="button" data-tour-chapter="1"><span>CHAPTER 2</span><strong>My Journey</strong><small>Education &amp; interests</small></button>
+        <button type="button" data-tour-chapter="2"><span>CHAPTER 3</span><strong>My Projects</strong><small>Ideas in practice</small></button>
+        <button type="button" data-tour-chapter="3"><span>CHAPTER 4</span><strong>Beyond Technology</strong><small>Leadership &amp; campus</small></button>
+        <button type="button" data-tour-chapter="4"><span>CHAPTER 5</span><strong>Network Lab</strong><small>Explore the connection</small></button>
+      </nav>
+      <div class="tour-stage"><div id="tour-guide-slot" class="tour-guide-slot"></div><div class="tour-story">
+        <div class="tour-progress-row"><span id="tour-chapter-position" role="status" aria-live="polite">Chapter 1 of 5</span><progress id="tour-progress" value="1" max="5" aria-label="Tour chapter position">1 of 5</progress></div>
+        <h3 id="tour-chapter-title">Welcome</h3>
+        <p class="tour-transcript" id="tour-transcript" aria-label="Full narration transcript"></p>
+        <p class="subtitle-note" id="subtitle-note">Full transcript shown. Word highlighting is used only when the browser supplies speech boundary events.</p>
+        <div class="tour-evidence"><span class="note-label" id="tour-evidence-label">THE PERSON BEHIND THE PROJECTS</span><p id="tour-evidence-copy"></p><a class="tour-section-link" id="tour-section-link" href="#about">Explore my profile</a></div>
+        <div class="narration-panel" aria-label="English narration controls"><div class="narration-heading"><strong>Listen in English</strong><span id="voice-description">Checking available browser voices…</span></div><div class="narration-buttons"><button type="button" id="voice-play" class="button button-primary button-small">Play</button><button type="button" id="voice-pause" class="button button-outline button-small" disabled>Pause</button><button type="button" id="voice-resume" class="button button-outline button-small" disabled>Resume</button><button type="button" id="voice-stop" class="button button-outline button-small" disabled>Stop</button><button type="button" id="voice-replay" class="button button-outline button-small">Replay</button></div><p id="voice-status" class="voice-status" role="status" aria-live="polite">Narration is off. Choose Play when you’re ready.</p></div>
+        <label class="quiet-mode-label"><input type="checkbox" id="tour-quiet-mode"> Quiet measurement mode</label><p class="quiet-mode-note">Stops narration and character motion. For comparable loading observations, exit the tour and reload with narration off. Browser or system voices may use their own services, outside Resource Timing.</p>
+        <div class="tour-pagination"><button type="button" id="tour-previous" class="button button-outline button-small" disabled>Previous</button><span>Explore in any order.</span><button type="button" id="tour-next" class="button button-primary button-small">Next</button></div>
+      </div></div>
+      <div id="hub-panel-content" class="hub-panel-content"></div>
+      <div class="hub-panel-bottom"><button id="hub-back-bottom" class="button button-outline" type="button">Back to My World</button></div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="reveal"><p class="eyebrow">THE PERSPECTIVE</p><h2 id="about-title">Curiosity, shaped<br>into <span class="serif accent">useful systems.</span></h2><p class="section-aside">Where analytical depth meets product thinking.</p></div>
+        <div class="about-copy reveal"><p class="lead">I’m a third-year Big Data Science and Technology student at Xi’an Jiaotong–Liverpool University, interested in what happens when data becomes something people can use.</p><p>My interests span AI, data science, intelligent systems and FinTech. I enjoy moving between analysis and prototyping: finding a meaningful signal, making it understandable, and building a practical way to act on it.</p><p>Across market intelligence, customer analytics and AI product concepts, I’m developing a practice grounded in clear reasoning, considered interfaces and responsible interpretation.</p></div>
+      </div>
+    </section>
+
+    <section class="section container journey-section" id="journey" aria-labelledby="journey-title"><div class="section-heading"><div><p class="eyebrow">LEARNING IN MOTION</p><h2 id="journey-title">My <span class="serif accent">Journey.</span></h2></div><p>Education, practice and the next horizon.</p></div><article class="education-card" id="education"><span class="note-label">EDUCATION · 2024–2028</span><h3>Xi’an Jiaotong–Liverpool University</h3><p>Big Data Science and Technology</p><span>Third-year student · AI, intelligent data analysis &amp; FinTech</span></article>
+      <ol class="journey-timeline"><li><span>2024</span><div><h3>A university chapter begins</h3><p>Big Data Science and Technology at Xi’an Jiaotong–Liverpool University.</p></div></li><li><span>THIRD YEAR</span><div><h3>Connecting knowledge with practice</h3><p>Exploring artificial intelligence, intelligent data analysis and FinTech through academic work and student projects.</p></div></li><li><span>2028 · PLANNED</span><div><h3>Looking ahead</h3><p>The end of the 2024–2028 study period, with an interest in building useful data-driven products and analytical systems.</p></div></li></ol><div class="coursework-context"><h3>Coursework &amp; project practice</h3><p>Socket networking, MapReduce, Hadoop and Spark, and Spark MLlib connect networking and distributed computing with hands-on analytical work. These are areas of existing coursework practice, not additional claimed qualifications.</p></div></section>
+    <section class="section container toolkit-section" id="toolkit" aria-labelledby="toolkit-title"><div class="section-heading"><div><p class="eyebrow">TOOLS WITH A PURPOSE</p><h2 id="toolkit-title">My <span class="serif accent">Toolkit.</span></h2></div><p>Practical skills, without percentage scores.</p></div><div class="toolkit-groups"><article><span class="toolkit-symbol" aria-hidden="true">{ }</span><h3>Data &amp; Analysis</h3><ul class="tag-list"><li>Python</li><li>SQL</li><li>Data Analysis</li><li>Data Visualization</li></ul></article><article><span class="toolkit-symbol" aria-hidden="true">✦</span><h3>Intelligent Systems</h3><ul class="tag-list"><li>Machine Learning</li><li>AI Applications</li></ul></article><article><span class="toolkit-symbol" aria-hidden="true">◇</span><h3>Product &amp; Workflow</h3><ul class="tag-list"><li>Web Prototyping</li><li>Git / GitHub</li></ul></article></div></section>
+
+    <section class="section projects-section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">SELECTED WORK</p><h2 id="projects-title">Ideas into <span class="serif accent">practice.</span></h2></div><p>Four explorations at the intersection<br>of data, intelligence and experience.</p></div>
+      <div class="project-toolbar reveal"><div class="filter-group" role="group" aria-label="Filter projects"><button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All work <span>04</span></button><button type="button" class="filter-button" data-filter="analytics" aria-pressed="false">Data &amp; Analytics</button><button type="button" class="filter-button" data-filter="ai" aria-pressed="false">AI &amp; Products</button></div><p class="project-count" role="status" aria-live="polite" aria-atomic="true">Showing 4 projects</p></div>
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="analytics">
+          <div class="project-media germania-media"><div class="media-topline" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span>PROJECT GERMANIA / MARKET INTELLIGENCE</span></div><img src="assets/germania-dashboard.png" alt="Project Germania dashboard comparing automotive prices, inventory and market signals" width="2048" height="1143" loading="lazy"></div>
+          <div class="project-body"><div class="project-meta"><span>MARKET INTELLIGENCE</span><span>Dashboard &amp; analysis</span></div><h3><button class="project-open" type="button" data-project="germania" aria-haspopup="dialog">Project Germania<span class="card-open-symbol" aria-hidden="true">+</span></button></h3><p>German automotive market intelligence across more than 9,000 processed vehicle listing records, connecting pricing, inventory and news analysis.</p><ul class="project-tags" aria-label="Project tools"><li>Python</li><li>SQLite</li><li>Streamlit</li><li>Plotly</li></ul><span class="case-study-label" aria-hidden="true">Explore the case study</span></div>
+        </article>
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-media mallai-media"><span class="media-watermark" aria-hidden="true">Less wandering.<br><span>More wonderful.</span></span><img class="phone phone-first" src="assets/mallai-plan.png" alt="MallAI mobile prototype with a shopping request, time budget and starting location" width="288" height="545" loading="lazy"><img class="phone phone-second" src="assets/mallai-detour.png" alt="MallAI route update prototype suggesting a detour around a simulated crowded area" width="288" height="545" loading="lazy"><span class="media-corner-label">TEAM PROJECT · TEAM LEADER</span></div>
+          <div class="project-body"><div class="project-meta"><span>AI PRODUCT DESIGN</span><span>Team project</span></div><h3><button class="project-open" type="button" data-project="mallai" aria-haspopup="dialog">MallAI<span class="card-open-symbol" aria-hidden="true">+</span></button></h3><p>An AI-assisted mall mission planner that connects shopping intent, time budgets and adaptive routes.</p><ul class="project-tags" aria-label="Project tools"><li>Softr</li><li>AI Planning</li><li>Database Design</li><li>UX</li></ul><span class="case-study-label" aria-hidden="true">Explore the case study</span></div>
+        </article>
+        <article class="project-card reveal" data-category="analytics">
+          <div class="project-media banking-media"><span class="media-corner-label">SYNTHETIC DATA STUDY</span><div class="bank-image-wrap"><img src="assets/bank-heatmap.png" alt="Simulated banking customer heatmaps comparing asset, transaction and product segmentation thresholds" width="1344" height="451" loading="lazy"></div><span class="media-footnote">Finding opportunity beyond the obvious.</span></div>
+          <div class="project-body"><div class="project-meta"><span>CUSTOMER ANALYTICS</span><span>Synthetic-data study</span></div><h3><button class="project-open" type="button" data-project="banking" aria-haspopup="dialog">Retail Banking Intelligence<span class="card-open-symbol" aria-hidden="true">+</span></button></h3><p>A study of 5,000 synthetic customer samples, exploring segmentation and long-tail opportunity. No real customer records are publicly released.</p><ul class="project-tags" aria-label="Project tools"><li>Python</li><li>pandas</li><li>matplotlib</li><li>Segmentation</li></ul><span class="case-study-label" aria-hidden="true">Explore the case study</span></div>
+        </article>
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-media silk-media"><img src="assets/silk-tryon.png" alt="Silk Genesis Studio concept interface with a virtual garment visualization and illustrative rendering telemetry" width="961" height="557" loading="lazy"><span class="media-corner-label">CONCEPT / PROTOTYPE</span></div>
+          <div class="project-body"><div class="project-meta"><span>INTELLIGENT EXPERIENCES</span><span>Concept / prototype</span></div><h3><button class="project-open" type="button" data-project="silk" aria-haspopup="dialog">Silk Genesis Studio<span class="card-open-symbol" aria-hidden="true">+</span></button></h3><p>A digital fashion concept connecting AI recommendation, multimodal analysis and virtual try-on interaction.</p><ul class="project-tags" aria-label="Project tools"><li>AI Recommendation</li><li>Multimodal</li><li>3D Concepts</li><li>UI/UX</li></ul><span class="case-study-label" aria-hidden="true">Explore the case study</span></div>
+        </article>
+      </div>
+      <noscript><p class="notice">JavaScript is disabled. All project summaries remain visible; enable JavaScript for filters, expanded case studies and browser performance measurements.</p></noscript>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title"><div class="container experience-grid"><div class="reveal"><p class="eyebrow">BEYOND THE ANALYSIS</p><h2 id="experience-title">Building with purpose.<br><span class="serif accent">Working with people.</span></h2><p class="section-aside">Leadership, campus life and the people behind good ideas.</p></div><div class="experience-list reveal"><article><span class="experience-icon" aria-hidden="true">◎</span><div><h3>Student Development Association — Acting President</h3><p>Organising student activities, enterprise campus talks and technology exchange events, bringing people together through collaboration and shared interests.</p></div></article><article><span class="experience-icon" aria-hidden="true">✦</span><div><h3>Entrepreneurship in practice</h3><p>Reached the semi-finals of the XJTLU Entrepreneurship Dreamers Competition, exploring how ideas can develop into meaningful product concepts.</p></div></article><article><span class="experience-icon" aria-hidden="true">⌘</span><div><h3>Class Representative</h3><p>Representing classmates and helping connect student perspectives with the wider academic community.</p></div></article><article><span class="experience-icon" aria-hidden="true">◇</span><div><h3>MallAI — Team Leader</h3><p>Coordinating AI task planning, dynamic detour interactions and user testing within a collaborative student prototype.</p></div></article></div></div></section>
+
+    <section class="section insights-section container" id="insights" aria-labelledby="insights-title">
+      <div class="section-heading reveal"><div><p class="eyebrow">UNDER THE SURFACE</p><h2 id="insights-title">Network <span class="serif accent">Insights.</span></h2></div><p>A closer look at how this page<br>arrives in your browser.</p></div>
+      <div class="insights-panel reveal"><div class="insights-top"><div><span class="insights-label">BROWSER PERFORMANCE SNAPSHOT</span><p id="measurement-context">Measurements appear when browser timing is available.</p></div><button class="button button-small button-outline" id="refresh-metrics" type="button">Refresh snapshot</button></div>
+        <div class="metrics-grid" aria-live="polite" aria-atomic="true" id="metrics-grid">
+          <article class="metric-card"><h3>Page load</h3><p class="metric-value" id="metric-load">—</p><p>Navigation start to the end of the load event.</p></article>
+          <article class="metric-card"><h3>DOM content loaded</h3><p class="metric-value" id="metric-dom">—</p><p>Navigation start to the end of DOMContentLoaded.</p></article>
+          <article class="metric-card"><h3>Observed resources</h3><p class="metric-value" id="metric-resources">—</p><p>Resource Timing entries currently recorded, excluding the document.</p></article>
+          <article class="metric-card"><h3>Reported transfer</h3><p class="metric-value" id="metric-transfer">—</p><p>Sum of positive transfer sizes reported for the document and recorded resources.</p></article>
+        </div>
+        <div class="timing-detail"><div class="timing-heading"><h3>One page. Several stages.</h3><span id="timing-total">Navigation timing</span></div><div class="timing-track" id="timing-track" role="img" aria-label="Navigation phases are not available yet"><span class="timing-phase phase-response" id="phase-response"></span><span class="timing-phase phase-dom" id="phase-dom"></span><span class="timing-phase phase-load" id="phase-load"></span></div><ul class="timing-legend"><li><i class="legend-response"></i>Start → response end <span id="time-response">—</span></li><li><i class="legend-dom"></i>Response → DOM ready <span id="time-dom">—</span></li><li><i class="legend-load"></i>DOM ready → load <span id="time-load">—</span></li></ul></div>
+        <p class="metric-note" id="transfer-note">Browser-observed measurements, not a synthetic benchmark. Cached resources, browser privacy rules and local files can limit transfer-size reporting.</p>
+      </div>
+      <div class="insights-notes reveal"><div><span class="note-label">WHAT THESE NUMBERS MEAN</span><p>These are client-side observations from Navigation Timing and Resource Timing. Loading includes browser and application work; it is not ICMP ping, a direct bandwidth test or a measure of a server’s overall performance.</p></div><div><span class="note-label">HOW THIS SUPPORTS Q2</span><p>This snapshot provides a starting point for later inspection of requests, caching and loading behavior using browser developer tools. It does not replace packet captures or controlled network experiments.</p></div></div>
+      <p class="network-tour-note">For comparable loading observations, keep narration off, exit the tour and reload. Refresh snapshot stops guide narration and character motion; it does not reload the page or perform a controlled network experiment.</p>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-title"><div class="container"><div class="contact-top reveal"><div><p class="eyebrow">THE NEXT CONVERSATION</p><h2 id="contact-title">Good ideas start<br>with <span class="serif accent">a conversation.</span></h2></div><div class="contact-copy"><p>I’m interested in thoughtful work across data, AI and intelligent products. Explore my work and connect through GitHub.</p><p class="contact-placeholder">Only my confirmed public GitHub profile is linked here.</p></div></div><div class="contact-links reveal"><a href="https://github.com/LHX650" target="_blank" rel="noopener noreferrer"><span class="contact-link-label">GITHUB</span><span>github.com/LHX650</span></a></div></div></section>
+  </main>
+
+  <footer class="site-footer container"><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">HL<span>.</span></span><span>Hongxian Lu</span></a><p>Thoughtfully built with HTML, CSS &amp; JavaScript.</p><a href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+  <button id="return-to-tour" class="return-to-tour" type="button" hidden>Back to digital guide</button>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description"><div class="dialog-shell"><header class="dialog-header"><span class="eyebrow" id="dialog-category">PROJECT CASE STUDY</span><button class="icon-button dialog-close" type="button" aria-label="Close project details"><span aria-hidden="true">×</span></button></header><div class="dialog-intro"><p class="dialog-type" id="dialog-type"></p><h2 id="dialog-title"></h2><p class="lead" id="dialog-description"></p><p class="project-disclosure" id="dialog-disclosure"></p></div><div class="dialog-gallery" id="dialog-gallery"></div><div class="dialog-details"><section><h3>Key contributions</h3><ul id="dialog-contributions"></ul></section><section><h3>Tools &amp; technologies</h3><ul class="tag-list" id="dialog-tools"></ul><h3 class="outcome-title">Outcome &amp; perspective</h3><p id="dialog-outcome"></p></section></div><div class="dialog-bottom"><span>HONGXIAN LU · SELECTED WORK</span><button class="button button-outline button-small dialog-close" type="button">Back to projects</button></div></div></dialog>
+</body>
+</html>
